@@ -1,0 +1,9 @@
+[project]
+name = "coen448-avl"
+version = "0.1.0"
+description = "AVL Tree implementation for COEN 448"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+addopts = "-q"
